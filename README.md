@@ -21,7 +21,7 @@ Seis abas, navegáveis pelo menu e por âncoras na URL (`#sobre`, `#tecnologias`
 
 ## Indicadores exibidos
 
-Conferidos via API do GitHub em 26/12/2026: 18 projetos próprios públicos, todos com CI no GitHub Actions (último run da `main` com sucesso nos 18), 237 casos de teste versionados (117 PHPUnit, 84 node:test e 36 JUnit) e 5 pull requests open source abertos, ainda não mesclados. Jakarta EE, React e TypeScript aparecem como **em estudo**, ainda sem projeto público. A contagem de repositórios é 25 no total: 18 projetos, 5 forks de contribuições, o repositório do perfil e o deste site.
+Conferidos via API do GitHub em 26/12/2026: 18 projetos próprios públicos, todos com CI no GitHub Actions (último run da `main` com sucesso nos 18), 240 casos de teste versionados (117 PHPUnit, 84 node:test e 39 JUnit) e 5 pull requests open source abertos, ainda não mesclados. Jakarta EE, React e TypeScript aparecem como **em estudo**, ainda sem projeto público. A contagem de repositórios é 25 no total: 18 projetos, 5 forks de contribuições, o repositório do perfil e o deste site.
 
 ## Capturas reais
 
