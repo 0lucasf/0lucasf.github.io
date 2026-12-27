@@ -12,7 +12,7 @@ O objetivo é apresentar, em um só lugar e sem exagero, quem ele é, o que sabe
 
 Seis abas, navegáveis pelo menu e por âncoras na URL (`#sobre`, `#tecnologias`, `#projetos`, `#open-source`, `#contato`):
 
-- **Início** — apresentação, tecnologias em destaque, contadores (projetos no GitHub, projetos FACEPE, pull requests abertos) e links de contato.
+- **Início** — apresentação, tecnologias em destaque, contadores (projetos no GitHub, projetos FACEPE, contribuições open source) e links de contato.
 - **Sobre** — trajetória, formação (Técnico em Redes de Computadores integrado ao Ensino Médio, ETE Francisco de Matos Sobrinho, dezembro de 2026), pesquisa FACEPE, monitoria e Grêmio Estudantil.
 - **Tecnologias** — stack organizada por área, com logos.
 - **Meus Projetos** — lista buscada ao vivo da API pública do GitHub (`api.github.com/users/0lucasf/repos`), com nome, descrição e linguagem de cada repositório próprio; forks de contribuições ficam de fora. Se a API não responder, o site usa uma lista de reserva embutida no próprio arquivo.
@@ -21,7 +21,7 @@ Seis abas, navegáveis pelo menu e por âncoras na URL (`#sobre`, `#tecnologias`
 
 ## Indicadores exibidos
 
-Conferidos via API do GitHub em 26/12/2026: 18 projetos próprios públicos, todos com CI no GitHub Actions (último run da `main` com sucesso nos 18), 240 casos de teste versionados (117 PHPUnit, 84 node:test e 39 JUnit) e 5 pull requests open source abertos, ainda não mesclados. Jakarta EE, React e TypeScript aparecem como **em estudo**, ainda sem projeto público. A contagem de repositórios é 25 no total: 18 projetos, 5 forks de contribuições, o repositório do perfil e o deste site.
+Conferidos via API do GitHub em 26/12/2026: 18 projetos próprios públicos, todos com CI no GitHub Actions (último run da `main` com sucesso nos 18), 240 casos de teste versionados (117 PHPUnit, 84 node:test e 39 JUnit) e 5 contribuições open source (1 incorporada em 26/12/2026 — runthere, tradução de documentação —, 3 abertas e 1 em draft). Jakarta EE, React e TypeScript aparecem como **em estudo**, ainda sem projeto público. A contagem de repositórios é 25 no total: 18 projetos, 5 forks de contribuições, o repositório do perfil e o deste site.
 
 ## Capturas reais
 
