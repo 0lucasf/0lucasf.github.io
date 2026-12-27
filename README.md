@@ -1,16 +1,27 @@
-# Lucas França — Desenvolvedor Full Stack
+# Lucas França — Portfólio
 
-Site portfólio pessoal, publicado em https://0lucasf.github.io
+Site portfólio pessoal de Lucas França.
 
 Desenvolvedor Full Stack | PHP · Laravel · Java · Spring Boot · JavaScript | MySQL · PostgreSQL · Firebird
 
-Da concepção a sistemas reais.
+Da concepção a sistemas reais. Publicado em **https://0lucasf.github.io** pelo GitHub Pages, a partir da branch `main` deste repositório.
 
-## O que é
+O objetivo é apresentar, em um só lugar e sem exagero, quem ele é, o que sabe fazer com evidência pública e onde conferir: projetos no GitHub, contribuições open source e canais de contato (LinkedIn, GitHub, Currículo Lattes, e-mail e Instagram).
 
-Página única em HTML, CSS e JavaScript puros (sem framework e sem etapa de build), com abas por hash (Início, Sobre, Tecnologias, Meus Projetos, Open Source e Contato), tema claro/escuro com a escolha guardada no navegador e menu hambúrguer. A lista de projetos é buscada ao vivo da API pública do GitHub (`api.github.com/users/0lucasf/repos`), com uma lista fixa de reserva caso a API não responda; os 18 projetos próprios são exibidos sem contar o repositório do perfil, o deste site e os forks de contribuições open source.
+## O que o site mostra
 
-Indicadores exibidos no site, conferidos via API do GitHub em 26/12/2026: 18 projetos próprios públicos, todos com CI no GitHub Actions (último run da `main` com sucesso nos 18), 237 casos de teste versionados (117 PHPUnit, 84 node:test e 36 JUnit) e 5 pull requests open source abertos, ainda não mesclados. Jakarta EE, React e TypeScript aparecem como **em estudo**, ainda sem projeto público.
+Seis abas, navegáveis pelo menu e por âncoras na URL (`#sobre`, `#tecnologias`, `#projetos`, `#open-source`, `#contato`):
+
+- **Início** — apresentação, tecnologias em destaque, contadores (projetos no GitHub, projetos FACEPE, pull requests abertos) e links de contato.
+- **Sobre** — trajetória, formação (Técnico em Redes de Computadores integrado ao Ensino Médio, ETE Francisco de Matos Sobrinho, dezembro de 2026), pesquisa FACEPE, monitoria e Grêmio Estudantil.
+- **Tecnologias** — stack organizada por área, com logos.
+- **Meus Projetos** — lista buscada ao vivo da API pública do GitHub (`api.github.com/users/0lucasf/repos`), com nome, descrição e linguagem de cada repositório próprio; forks de contribuições ficam de fora. Se a API não responder, o site usa uma lista de reserva embutida no próprio arquivo.
+- **Open Source** — as contribuições a projetos de outras comunidades, separadas dos projetos próprios, com o estado de cada pull request.
+- **Contato** — LinkedIn, GitHub, Currículo Lattes, e-mail (com botão de copiar) e Instagram.
+
+## Indicadores exibidos
+
+Conferidos via API do GitHub em 26/12/2026: 18 projetos próprios públicos, todos com CI no GitHub Actions (último run da `main` com sucesso nos 18), 237 casos de teste versionados (117 PHPUnit, 84 node:test e 36 JUnit) e 5 pull requests open source abertos, ainda não mesclados. Jakarta EE, React e TypeScript aparecem como **em estudo**, ainda sem projeto público. A contagem de repositórios é 25 no total: 18 projetos, 5 forks de contribuições, o repositório do perfil e o deste site.
 
 ## Capturas reais
 
@@ -32,27 +43,60 @@ Capturas da página inicial renderizada em Chromium headless a partir do `index.
 
 <img src="assets/mobile-tema-claro.png" alt="Página inicial do portfólio em mobile, tema claro" width="320">
 
-## Responsividade e acessibilidade
+## Tecnologias reais
 
-Verificado na mesma rodada de capturas:
+Sem framework e sem etapa de build:
 
-- Sem rolagem horizontal em 1440, 390 e 320 px de largura (largura do documento menor que a da janela nos três casos).
-- Contraste dos textos principais acima de 4,5:1 nos dois temas (tema escuro: texto principal 15,6:1, secundário 9,6:1; tema claro: 12,5:1 e 6,8:1, medidos sobre a cor de fundo).
-- `lang="pt-BR"`, foco visível (`:focus-visible`), respeito a `prefers-reduced-motion`, botões de tema e menu com `aria-label`/`aria-expanded`, menu fechado com `inert` (fora da ordem de tabulação) e fechamento com Esc.
-- Logos das tecnologias são imagens decorativas (`alt=""`) ao lado do nome em texto; se uma logo falhar, a sigla aparece no lugar.
+- **HTML5, CSS3 e JavaScript puro** em um único arquivo, `index.html` (cerca de 230 KB, incluindo foto e logos embutidos em base64/SVG).
+- **Tema claro/escuro** com preferência salva no navegador (`localStorage`, chave `lucas-franca-tema`).
+- **API pública do GitHub** para a lista de projetos, com reserva local em caso de falha ou limite de requisições.
+- **Google Fonts** para a tipografia.
+- **GitHub Pages** para a publicação: todo push na `main` atualiza o site.
 
-## Como rodar
+## Estrutura
 
-Não precisa instalar nada: abra o `index.html` no navegador ou sirva a pasta com qualquer servidor estático, por exemplo:
-
-```bash
-python3 -m http.server 8000
-# depois abra http://localhost:8000
+```
+0lucasf.github.io/
+├── index.html   # o site inteiro: marcação, estilos, scripts, foto e logos
+├── assets/      # capturas reais usadas neste README
+└── README.md    # este arquivo
 ```
 
-A publicação é o GitHub Pages deste repositório: push na branch `main` atualiza o site.
+Dentro do `index.html`, cada aba é uma `<section data-view="...">`; o JavaScript troca a aba visível conforme a âncora da URL e atualiza o título da página. A lista de reserva dos projetos fica no objeto `INFO`, no script ao final do arquivo.
 
-## Limitações
+## Como rodar localmente
 
-- As fontes (Google Fonts) e a lista ao vivo de projetos dependem de rede; sem rede, o site usa fontes do sistema e a lista fixa de reserva.
-- Os números de projetos/testes escritos nos textos são conferidos manualmente e podem ficar defasados quando novos projetos forem publicados; a contagem de projetos da aba Meus Projetos é atualizada pela API.
+Não há dependências para instalar. Clone e sirva a pasta com qualquer servidor estático:
+
+```bash
+git clone https://github.com/0lucasf/0lucasf.github.io.git
+cd 0lucasf.github.io
+python3 -m http.server 8000
+# abra http://localhost:8000
+```
+
+Abrir o `index.html` direto no navegador também funciona; o servidor local é recomendado para reproduzir o comportamento do site publicado.
+
+## Acessibilidade
+
+- Documento em `lang="pt-BR"`, com títulos de página por aba.
+- Rótulos `aria-label` nos controles (menu, tema, voltar, copiar e-mail, links de contato) e textos alternativos nas imagens informativas; imagens decorativas com `alt=""`.
+- Foco visível para navegação por teclado (`:focus-visible`).
+- Respeito a `prefers-reduced-motion`: animações e transições são reduzidas para quem pede menos movimento no sistema.
+- Menu fechado com `inert`, fora da ordem de tabulação, e fechamento com Esc.
+- Sem rolagem horizontal em 1440, 390 e 320 px de largura, medido em Chromium headless em 26/12/2026.
+- Contraste dos textos principais acima de 4,5:1 nos dois temas (escuro: 15,6:1 e 9,6:1; claro: 12,5:1 e 6,8:1, sobre a cor de fundo).
+
+## Manutenção
+
+- **Conteúdo e visual:** editar o `index.html` e dar push na `main`; o GitHub Pages publica sozinho, sem build.
+- **Projeto novo no GitHub:** a aba Meus Projetos pega da API automaticamente. Para o projeto também aparecer na lista de reserva (quando a API falha), adicionar uma entrada no objeto `INFO` do script, com nome de exibição, tag, descrição curta e linguagem.
+- **Estado dos pull requests open source:** atualizar os cartões da aba Open Source quando um PR for mesclado, fechado ou sair de draft — o site não consulta esse estado ao vivo.
+- **Alinhamento:** manter nome, formação e tecnologias coerentes com o [perfil no GitHub](https://github.com/0lucasf) e o [LinkedIn](https://www.linkedin.com/in/lucas-franca-dev); tecnologia em estudo não deve ser apresentada como comprovada.
+- Antes de publicar, conferir o site em tema claro e escuro e em largura de celular, e validar que nenhum dado pessoal além dos canais de contato públicos entrou no arquivo.
+
+## Limitações conhecidas
+
+- Arquivo único grande: simples de publicar, mas qualquer edição exige cuidado para não quebrar outra aba; não há testes automatizados do site.
+- A lista de projetos depende da API pública do GitHub (limite de requisições sem autenticação); a reserva embutida cobre a falha, mas pode ficar atrás de um repositório recém-criado até ser atualizada.
+- O estado dos pull requests open source é texto fixo e envelhece se não for revisado.
