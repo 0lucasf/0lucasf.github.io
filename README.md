@@ -15,13 +15,13 @@ Seis abas, navegáveis pelo menu e por âncoras na URL (`#sobre`, `#tecnologias`
 - **Início** — apresentação, tecnologias em destaque, contadores (projetos no GitHub, projetos FACEPE, contribuições open source) e links de contato.
 - **Sobre** — trajetória, formação (Técnico em Redes de Computadores integrado ao Ensino Médio, ETE Francisco de Matos Sobrinho, dezembro de 2026), pesquisa FACEPE, monitoria e Grêmio Estudantil.
 - **Tecnologias** — stack organizada por área, com logos.
-- **Meus Projetos** — lista buscada ao vivo da API pública do GitHub (`api.github.com/users/0lucasf/repos`), com nome, descrição e linguagem de cada repositório próprio; forks de contribuições ficam de fora. Se a API não responder, o site usa uma lista de reserva embutida no próprio arquivo.
+- **Meus Projetos** — lista buscada ao vivo da API pública do GitHub (`api.github.com/users/0lucasf/repos`), com nome, descrição e linguagem de cada projeto; só entram os projetos da lista curada do portfólio embutida no arquivo (forks de contribuições e repositórios fora da lista ficam de fora). Se a API não responder, o site usa uma lista de reserva embutida no próprio arquivo.
 - **Open Source** — as contribuições a projetos de outras comunidades, separadas dos projetos próprios, com o estado de cada pull request.
 - **Contato** — LinkedIn, GitHub, Currículo Lattes, e-mail (com botão de copiar) e Instagram.
 
 ## Indicadores exibidos
 
-Conferidos via API do GitHub em 26/12/2026: 18 projetos próprios públicos, todos com CI no GitHub Actions (último run da `main` com sucesso nos 18), 240 casos de teste versionados rodando no CI, contados pelos métodos/casos declarados no código-fonte (117 PHPUnit, 84 node:test e 39 JUnit), com Composer Audit (`composer audit --locked`) nos 5 projetos Laravel; fora dessa conta, o crediario-parcelas tem 23 conferências de regressão executadas manualmente contra um banco Firebird descartável, que não rodam no CI; e 5 contribuições open source (1 incorporada em 26/12/2026 — runthere, tradução de documentação —, 3 abertas e 1 em draft). Jakarta EE, React e TypeScript aparecem como **em estudo**, ainda sem projeto público. A contagem de repositórios é 25 no total: 18 projetos, 5 forks de contribuições, o repositório do perfil e o deste site.
+Conferidos em 01/01/2027: 19 projetos próprios públicos, todos com licença MIT (19/19), documentação revisada, diagramas em 10 repositórios e integração contínua aprovada (19/19, último run da `main` com sucesso nos 19). São 658 casos de teste nos 19 repositórios — 1.037 execuções por rodada completa de CI, contando as repetições por banco e versão de PHP (casos contados no código de cada suíte, parametrizados expandidos, e conferidos contra os logs do CI; a suíte de segurança de login tem 17 casos no mesmo template nos 9 projetos PHP sem framework). Jakarta EE, React e TypeScript aparecem como **em estudo**, ainda sem projeto público. Contribuições open source: 5 (2 incorporadas, 2 abertas aguardando revisão e 1 fechada sem incorporar). A contagem de repositórios é 26 no total: 19 projetos, 5 forks de contribuições, o repositório do perfil e o deste site.
 
 ## Capturas reais
 
